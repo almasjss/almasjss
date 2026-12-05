@@ -10,10 +10,7 @@ Backend engineer (Java/Kotlin) in Almaty. I work on backend and messaging servic
 
 **Stack**
 
-`Java` `Kotlin` `Spring Boot` `PostgreSQL` `Flutter` `Android`
+`Java` `Kotlin` `Spring Boot` `PostgreSQL` `Ktor` `Android`
 
-**Open source**
-
-- [whatsapp-gateway-oss](https://github.com/almasjss/whatsapp-gateway-oss) — multi-tenant WhatsApp gateway (Baileys, BullMQ, Redis)
 
 📍 Almaty, Kazakhstan
